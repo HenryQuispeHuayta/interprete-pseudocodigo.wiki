@@ -1,1 +1,1 @@
-Welcome to the interprete-pseudocodigo wiki!
+Este es un proyecto desarrollado con python, es un interprete en español.
